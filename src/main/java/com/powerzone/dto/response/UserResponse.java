@@ -1,6 +1,7 @@
 package com.powerzone.dto.response;
 
 import com.powerzone.model.Role;
+import com.powerzone.model.User;
 
 public class UserResponse {
 
@@ -11,6 +12,14 @@ public class UserResponse {
     private boolean enabled;
 
     public UserResponse() {
+    }
+
+    public UserResponse(User user) {
+        this.id = user.getId();
+        this.fullName = user.getFullName();
+        this.email = user.getEmail();
+        this.role = user.getRole();
+        this.enabled = user.isEnabled();
     }
 
     public Long getId() {

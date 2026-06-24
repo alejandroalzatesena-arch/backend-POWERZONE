@@ -60,6 +60,10 @@ public class ProgressHistory {
         return progressDate;
     }
 
+    public void setProgressDate(LocalDate progressDate) {
+        this.progressDate = progressDate;
+    }
+
     public User getUser() {
         return user;
     }
